@@ -1,0 +1,141 @@
+.subnav{
+   display: flex; 
+   justify-content: space-between;
+   height: 100px;
+   align-items: center;
+   width: 90%;
+
+
+}
+.left{
+    width: 150%;
+    display: flex;
+    justify-content: space-evenly;
+    height: 10px;
+    margin: auto;
+    margin-top: 10px;
+}
+.im{
+    height:auto;
+    width: auto;
+    
+}
+.inpt{
+    
+    width: 300px;
+    height: 20px;
+    border-radius: 10px;
+justify-content: space-evenly;
+
+}
+.right{
+    justify-content: space-between;
+    display: flex;
+    height: 30px;
+    width: 30px;
+    justify-content: space-evenly;
+}
+
+.reward{
+    background-color: rgb(2, 21, 2);
+    align-items: center;
+    color: white;
+    height: 90px;
+    justify-content: space-around;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:  x-large;
+}
+   .btn{
+    height: 30px;
+    width: 100px;
+    border-radius: 20px;
+    color: black;
+    
+
+   } 
+   .star{
+    margin-top: 2%;
+   }
+   .div1{
+    
+    
+    
+    background-image: "DASHBOARD_BG_WEB_8922d06e43.png" ;
+    
+   }
+   .img2{ height: 200px;
+    width: 100px;
+    margin-right: auto;
+
+    
+
+   
+
+   }
+
+   
+   .div1{
+    
+    height: 200px;
+    display: flex;
+    margin: auto;
+width: 85%;
+background-image: url(DASHBOARD_BG_WEB_8922d06e43.png);
+
+   }
+   
+   .div2{
+margin-bottom: 50%;
+    margin-left: 50px;
+    margin-top: 30px;
+    text-align: left;
+    color: white;
+    align-items:center;
+    justify-items: left;
+    padding: left;
+    
+   }
+   .btn2{
+    margin-right: 100px;
+    background-color: rgb(1, 29, 1);
+    color: white;
+    border-radius: 20px;
+    width: 200px;
+    height: 60px;
+    ;
+   }
+   .od{
+    border-radius: 20px;
+    height: 20px;
+    margin-top: 120px;
+    margin-left: 400px;
+   }
+   .img3{
+    border-radius: 50%;
+    height: 110px;
+   }
+   .div3{
+    display: flex;
+   }
+ .img4{
+    border-radius: 10%;
+    height: 90px;
+ }
+    .div4{
+        background-color: rgba(230, 244, 240, 0.948);
+    }
+    .subdi{margin-bottom:
+    margin-left: 40px;
+    margin-top: 10px;
+    text-align: left;
+    color: rgb(7, 0, 0);
+    align-items:center;
+    justify-items: left;
+    padding: left;
+    margin-right: 40px;
+
+    }
+    .ar{
+        margin-bottom: 30px;
+    }

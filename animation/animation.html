@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            color: white;
+            width: 200px;
+            height: 200px;
+            text-align: center;
+            background-color: rgb(58, 31, 58);
+            font-size: 30px;
+            animation:colorchange 3s ease-in-out;
+        }
+        @keyframes slideleft{
+            from{
+                transform: translateX(600%);
+            }
+        }
+        @keyframes rotate{
+            50%{
+                transform: rotate(180deg);
+            }
+        }
+        @keyframes slideright{
+            to{transform: translateX(300%);
+            }
+        }
+        @keyframes slideup{
+            from{
+                transform: translateY(1000%);
+            }
+        }
+       @keyframes slidedown{
+            to{
+                transform: translateY(1000%);
+            }
+        } 
+        @keyframes colorchange{
+            0%{background-color: darkblue;
+
+            }
+            10%{
+                background-color: darkgreen;
+            }
+            20%{
+                background-color: black;
+            }
+            30%{
+                background-color: aqua;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        welcome
+    </div>
+</body>
+</html>
